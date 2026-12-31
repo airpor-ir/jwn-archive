@@ -13,15 +13,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T10:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T10:02:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست10:02"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,37 @@
       "first_seen": "2026-12-30T20:45:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T10:12:40+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T10:02:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست10:02"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
