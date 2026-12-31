@@ -1,0 +1,28 @@
+direction,id,date,flight_number,at,field,from,to
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:12:40+03:30,actual,,2026-12-31T10:02:00
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:12:40+03:30,dispatch_status_en,On Time,Arrived
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:12:40+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:12:40+03:30,board_status_fa,طبق برنامه,نشست10:02
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:22:32+03:30,remark_en,,Baggage Claim
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:22:32+03:30,remark_fa,,دریافت بار
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:22:32+03:30,board_status_fa,نشست10:02,نشست10:02 | دریافت بار
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:42:36+03:30,remark_en,Baggage Claim,
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:42:36+03:30,remark_fa,دریافت بار,
+arrivals,IRM1090,2026-12-31,IRM1090,2026-12-31T10:42:36+03:30,board_status_fa,نشست10:02 | دریافت بار,نشست10:02
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T09:12:37+03:30,dispatch_status_en,On Time,
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T09:12:37+03:30,dispatch_status_fa,طبق برنامه,
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T09:12:37+03:30,remark_en,,Check-in Now
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T09:12:37+03:30,remark_fa,,پذیرش مسافر
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T09:12:37+03:30,board_status_fa,طبق برنامه,پذیرش مسافر
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T09:12:37+03:30,check_in_text,,4
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T10:52:39+03:30,remark_en,Check-in Now,Boarding
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T10:52:39+03:30,remark_fa,پذیرش مسافر,در حال سوار شدن
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T10:52:39+03:30,board_status_fa,پذیرش مسافر,در حال سوار شدن
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T10:52:39+03:30,check_in_text,4,
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:02:34+03:30,board_status_fa,در حال سوار شدن,پایان پذیرش مسافر | در حال سوار شدن
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:12:42+03:30,actual,,2026-12-31T11:09:00
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:12:42+03:30,dispatch_status_en,,Departed
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:12:42+03:30,dispatch_status_fa,,پروازکرد
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:12:42+03:30,remark_en,Boarding,
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:12:42+03:30,remark_fa,در حال سوار شدن,
+departures,IRM1091,2026-12-31,IRM1091,2026-12-31T11:12:42+03:30,board_status_fa,پایان پذیرش مسافر | در حال سوار شدن,پروازکرد11:09
