@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "IRM1090": {
+      "flight_number": "IRM1090",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7115e9",
+      "tracked_from": "2026-12-31T08:01:00+03:30",
+      "tracked_to": "2026-12-31T08:01:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "IRM1091": {
+      "flight_number": "IRM1091",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7115e9",
+      "tracked_from": "2026-12-31T11:09:00+03:30",
+      "tracked_to": "2026-12-31T11:09:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
